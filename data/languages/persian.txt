@@ -319,7 +319,7 @@ Browser
 Ghost
 == ﺡﻭﺭ ﺖﻟﺎﺣ
 
-Loading DDNet Client
+Loading lolfree.client
 == ﺖﻨﯾﺪﯾﺩ ﺖﻨﯾﻼﮐ ﻥﺩﺮﮐ ﻩﺩﺎﻣﺁ ﻝﺎﺣﺭﺩ
 
 Reconnect in %d sec
@@ -1150,7 +1150,7 @@ DDNet
 Assets
 == ﺎﻫ ﯽﯾﺍﺭﺍﺩ
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == !ﺩﻮﺷ ﺕﺭﺎﺘﺳﺍ ﯼﺭ ﺪﯾﺎﺑ ﯽﻧﺎﺳﺭﺯﻭﺭ‌ﻪﺑ ﻞﯿﻤﮑﺗ ﯼﺍﺮﺑ ﺖﻨﯾﺪﯾﺩ ﺖﻨﯾﻼﮐ
 
 You must restart the game for all settings to take effect.
@@ -1357,10 +1357,10 @@ Run on join
 Chat command (e.g. showall 1)
 == (showall ١ ﻝﺎﺜﻣ ﻥﺍﻮﻨﻋ ﻪﺑ) ﺖﭼ ﻥﺎﻣﺮﻓ
 
-DDNet %s is available:
+lolfree.client %s is available:
 == :ﺖﺳﺍ ﺩﻮﺟﻮﻣ ﺖﻨﯾﺪﯾﺩ %s
 
-DDNet Client updated!
+lolfree.client updated!
 == !ﺪﺷ ﺯﻭﺭ ﻪﺑ ﺖﻨﯾﺪﯾﺩ ﺖﻨﯾﻼﮐ
 
 Emoticons
@@ -1393,7 +1393,7 @@ Tutorial
 Server executable not found, can't run server
 == ﺩﺮﮐ ﺍﺮﺟﺍ ﻥﺍﻮﺗ ﯽﻤﻧ ﺍﺭ ﺭﻭﺮﺳ ،ﺪﺸﻧ ﺍﺪﯿﭘ ﺭﻭﺮﺳ ﯽﯾﺍﺮﺟﺍ ﻞﯾﺎﻓ
 
-DDNet %s is out!
+lolfree.client %s is out!
 == !ﺪﺷ ﺮﺸﺘﻨﻣ %s ﺖﻨﯾﺪﯾﺩ
 
 Loading race demo files

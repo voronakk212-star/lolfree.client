@@ -199,7 +199,7 @@ Kick player
 Language
 == 語言
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet客戶端需要重新啟動才能完成更新！
 
 MOTD
@@ -622,8 +622,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == 顯示實體層背景地圖的圖塊層
 
-DDNet %s is available:
-== DDNet %s 現已可用：
+lolfree.client %s is available:
+== lolfree.client %s 現已可用：
 
 Update now
 == 現在更新
@@ -631,7 +631,7 @@ Update now
 Updating…
 == 更新中…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet 客戶端更新成功！
 
 No updates available
@@ -640,7 +640,7 @@ No updates available
 Check now
 == 檢查更新
 
-Loading DDNet Client
+Loading lolfree.client
 == 正在載入 DDNet 客戶端
 
 Browser
@@ -799,8 +799,8 @@ Are you sure that you want to disconnect your dummy?
 Hook collisions
 == 鉤索輔助線
 
-DDNet %s is out!
-== DDNet %s 已經更新了！
+lolfree.client %s is out!
+== lolfree.client %s 已經更新了！
 
 Markers
 == 標記

@@ -517,7 +517,7 @@ Browser
 Ghost
 == Duh
 
-Loading DDNet Client
+Loading lolfree.client
 == Učitavanje DDNet Klijenta
 
 Reconnect in %d sec
@@ -586,8 +586,8 @@ Countries
 Types
 == Tipovi
 
-DDNet %s is out!
-== DDNet %s je dostupan!
+lolfree.client %s is out!
+== lolfree.client %s je dostupan!
 
 Downloading %s:
 == Preuzimanje %s:
@@ -595,7 +595,7 @@ Downloading %s:
 Update failed! Check log…
 == Ažuriranje neuspješno! Provjeri log…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet Klijent ažuriran!
 
 Update now
@@ -751,7 +751,7 @@ Enable highlighted chat sound
 Map sound volume
 == Glasnoća zvuka mape
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet Klijent mora da se restartuje da bi završio ažuriranje!
 
 Show score
@@ -832,8 +832,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == Prikaži slojeve od pozadinske mape
 
-DDNet %s is available:
-== DDNet %s je dostupan:
+lolfree.client %s is available:
+== lolfree.client %s je dostupan:
 
 Updating…
 == Ažuriranje…

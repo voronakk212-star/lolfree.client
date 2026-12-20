@@ -464,16 +464,16 @@ Date
 DDNet
 == DDNet
 
-DDNet %s is available:
-== Доступний DDNet %s:
+lolfree.client %s is available:
+== Доступний lolfree.client %s:
 
-DDNet %s is out!
-== Вийшов DDNet %s!
+lolfree.client %s is out!
+== Вийшов lolfree.client %s!
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Потрібно перезапустити клієнт DDNet для завершення оновлення!
 
-DDNet Client updated!
+lolfree.client updated!
 == Клієнт DDNet оновлено!
 
 DDRace HUD
@@ -1012,7 +1012,7 @@ Loading assets
 Loading commands…
 == Завантаження команд…
 
-Loading DDNet Client
+Loading lolfree.client
 == Завантаження клієнта DDNet
 
 Loading demo file from storage

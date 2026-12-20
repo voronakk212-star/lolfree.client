@@ -185,7 +185,7 @@
 				"label": "CMake: build client",
 				"command": "build",
 				"targets": [
-					"DDNet"
+					"lolfree.client"
 				],
 				"group": {
 					"kind": "build",
@@ -217,7 +217,7 @@
 				"type": "lldb",
 				"request": "launch",
 				"name": "Launch client",
-				"program": "${workspaceFolder}/build/DDNet",
+				"program": "${workspaceFolder}/build/lolfree.client",
 				"preLaunchTask": "CMake: build client",
 				// use dbg configs like this
 				// "args": [ "dbg_gfx 0" ],
@@ -236,12 +236,12 @@
 			// useful for cross debugging the windows (wine) client
 			// for these you need the microsoft cpp extension
 			// start the wine executable like this:
-			// winedbg --gdb --no-start --port 55555 DDNet.exe
+			// winedbg --gdb --no-start --port 55555 lolfree.client.exe
 			{
 				"type": "cppdbg",
 				"request": "launch",
 				"name": "Attach to wine gdbserver",
-				"program": "${workspaceFolder}/build_win/DDNet.exe",
+				"program": "${workspaceFolder}/build_win/lolfree.client.exe",
 				"miDebuggerServerAddress": "localhost:55555",
 				"cwd": "${workspaceFolder}/build_win/",
 				"MIMode": "gdb",

@@ -517,7 +517,7 @@ Browser
 Ghost
 == Duch
 
-Loading DDNet Client
+Loading lolfree.client
 == Načítání DDNet Klienta
 
 Reconnect in %d sec
@@ -577,13 +577,13 @@ Countries
 Types
 == Módy
 
-DDNet %s is out!
-== DDNet %s je venku!
+lolfree.client %s is out!
+== lolfree.client %s je venku!
 
 Downloading %s:
 == Stahování %s:
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet Klient aktualizován!
 
 Update now
@@ -754,7 +754,7 @@ HUD
 DDNet
 == DDNet
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == K dokončení aktualizace je nutné restartovat klienta DDNet!
 
 Show score
@@ -838,8 +838,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == Zobrazit vrstvy dlaždic z mapy BG
 
-DDNet %s is available:
-== DDNet %s je k dispozici:
+lolfree.client %s is available:
+== lolfree.client %s je k dispozici:
 
 Updating…
 == Aktualizace…

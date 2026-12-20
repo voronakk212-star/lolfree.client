@@ -490,8 +490,8 @@ LAN
 Name plates size
 == Dimensione nomi
 
-DDNet %s is out!
-== È uscito DDNet %s!
+lolfree.client %s is out!
+== È uscito lolfree.client %s!
 
 Disconnect Dummy
 == Disconnetti il dummy
@@ -547,7 +547,7 @@ Browser
 Ghost
 == Ghost
 
-Loading DDNet Client
+Loading lolfree.client
 == Caricando Client DDNet
 
 Reconnect in %d sec
@@ -814,7 +814,7 @@ DDNet
 Assets
 == Asset
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Il Client DDNet deve essere riavviato per completare l'aggiornamento!
 
 Show score
@@ -904,8 +904,8 @@ Use current map as background
 Show tiles layers from BG map
 == Mostra i layer dei tile dalla mappa in sfondo
 
-DDNet %s is available:
-== DDNet %s è disponibile:
+lolfree.client %s is available:
+== lolfree.client %s è disponibile:
 
 Update now
 == Aggiorna ora
@@ -913,7 +913,7 @@ Update now
 Updating…
 == Aggiornamento in corso…
 
-DDNet Client updated!
+lolfree.client updated!
 == Client DDNet aggiornato!
 
 No updates available

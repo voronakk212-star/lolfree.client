@@ -1,3 +1,11 @@
+# lolfree.client
+
+Тёмный чёрно-белый форк DDNet с собственным логотипом и иконками.
+
+- Исходный проект: [DDNet](https://github.com/ddnet/ddnet).
+- Сборка для Windows: [BUILD_WINDOWS.md](BUILD_WINDOWS.md).
+- Официальное автообновление в этом форке отключено.
+
 [![DDraceNetwork](https://ddnet.org/ddnet-small.png)](https://ddnet.org)
 
 [![Build status](https://github.com/ddnet/ddnet/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/ddnet/ddnet/actions/workflows/build.yml?branch=master)

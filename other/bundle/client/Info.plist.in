@@ -17,12 +17,12 @@
 		<key>CFBundleVersion</key>
 		<string>${PROJECT_VERSION}</string>
 		<key>CFBundleIdentifier</key>
-		<string>org.DDNetClient.app</string>
+		<string>client.lolfree.app</string>
 		<key>CFBundleURLTypes</key>
 		<array>
 			<dict>
 				<key>CFBundleURLName</key>
-				<string>DDNet server link</string>
+				<string>lolfree.client server link</string>
 				<key>CFBundleURLSchemes</key>
 				<array>
 					<string>ddnet</string>
@@ -33,18 +33,18 @@
 		<array>
 			<dict>
 				<key>CFBundleTypeName</key>
-				<string>DDNet demo</string>
+				<string>lolfree.client demo</string>
 				<key>CFBundleTypeRole</key>
-				<string>DDNet demo viewer</string>
+				<string>lolfree.client demo viewer</string>
 				<key>LSItemContentTypes</key>
 				<array>
 					<string>dyn.ah62d4rv4ge80k3prr6</string>
 					<string>public.data</string>
 				</array>
 				<key>CFBundleTypeName</key>
-				<string>DDNet map</string>
+				<string>lolfree.client map</string>
 				<key>CFBundleTypeRole</key>
-				<string>DDNet map editor</string>
+				<string>lolfree.client map editor</string>
 				<key>LSItemContentTypes</key>
 				<array>
 					<string>dyn.ah62d4rv4ge8042pu</string>

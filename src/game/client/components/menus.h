@@ -658,6 +658,7 @@ protected:
 
 public:
 	void RenderBackground();
+	void RenderDarkOverlay();
 
 	CMenus();
 	int Sizeof() const override { return sizeof(*this); }

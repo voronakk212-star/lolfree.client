@@ -496,7 +496,7 @@ Name plates size
 Enable game sounds
 == Activer les sons du jeu
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Le client DDNet a besoin d'être redémarré pour finir la MAJ !
 
 Toggle dummy
@@ -550,8 +550,8 @@ Show all
 Vanilla skins only
 == Skins par défaut
 
-DDNet %s is out!
-== DDNet %s est disponible!
+lolfree.client %s is out!
+== lolfree.client %s est disponible!
 
 Show ghost
 == Afficher le fantôme
@@ -619,7 +619,7 @@ Game paused
 Team message
 == Message d'équipe
 
-DDNet Client updated!
+lolfree.client updated!
 == Le client DDNet est à jour!
 
 Show entities
@@ -745,8 +745,8 @@ Net
 Show HUD
 == Afficher l'interface
 
-DDNet %s is available:
-== DDNet %s est disponible:
+lolfree.client %s is available:
+== lolfree.client %s est disponible:
 
 Search
 == Chercher
@@ -793,7 +793,7 @@ FPM
 Enable replays
 == Activer les replays
 
-Loading DDNet Client
+Loading lolfree.client
 == Chargement du client DDNet
 
 Zoom in

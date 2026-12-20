@@ -610,8 +610,8 @@ Map sound volume
 No updates available
 == Brak dostępnych aktualizacji
 
-DDNet %s is available:
-== Dostępna jest nowa wersja DDNet %s:
+lolfree.client %s is available:
+== Dostępna jest nowa wersja lolfree.client %s:
 
 Update now
 == Aktualizuj
@@ -619,13 +619,13 @@ Update now
 Updating…
 == Aktualizuje…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet został zaktualizowany!
 
 Check now
 == Sprawdź
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet wymaga ponownego uruchomienia, aby zakończyć aktualizację!
 
 Connect Dummy
@@ -709,7 +709,7 @@ Suicides
 Show clan above name plates
 == Pokazuj klan nad nazwą gracza
 
-Loading DDNet Client
+Loading lolfree.client
 == Ładowanie klienta DDNet
 
 HUD
@@ -850,8 +850,8 @@ Length
 Are you sure that you want to disconnect your dummy?
 == Czy jesteś pewien, że chcesz odesłać kukłę?
 
-DDNet %s is out!
-== DDNet %s już jest!
+lolfree.client %s is out!
+== lolfree.client %s już jest!
 
 Converse
 == Czat prywatny

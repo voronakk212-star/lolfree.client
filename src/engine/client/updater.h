@@ -6,11 +6,13 @@
 
 #include <engine/updater.h>
 
+#include <game/version.h>
+
 #include <forward_list>
 #include <memory>
 #include <string>
 
-#define CLIENT_EXEC "DDNet"
+#define CLIENT_EXEC GAME_NAME
 #define SERVER_EXEC "DDNet-Server"
 
 #if defined(CONF_FAMILY_WINDOWS)

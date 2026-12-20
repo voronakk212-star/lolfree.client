@@ -561,7 +561,7 @@ Connected
 Loading map file from storage
 == Načítanie súboru mapy z úložiska
 
-Loading DDNet Client
+Loading lolfree.client
 == Načítanie DDNet Klienta
 
 Why are you slowmo replaying to read this?
@@ -1347,7 +1347,7 @@ DDNet
 Assets
 == Aktíva
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Na dokončenie aktualizácie je nutné reštartovať klienta DDNet!
 
 HUD
@@ -1596,8 +1596,8 @@ Chat command (e.g. showall 1)
 Unregister protocol and file extensions
 == Odregistrovať protokol a prípony súborov
 
-DDNet %s is available:
-== DDNet %s je k dispozícii:
+lolfree.client %s is available:
+== lolfree.client %s je k dispozícii:
 
 Update now
 == Aktualizovať teraz
@@ -1605,7 +1605,7 @@ Update now
 Updating…
 == Aktualizácia…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet Klient aktualizovaný!
 
 No updates available
@@ -1663,8 +1663,8 @@ Server executable not found, can't run server
 Play
 == Hrať
 
-DDNet %s is out!
-== DDNet %s je vonku!
+lolfree.client %s is out!
+== lolfree.client %s je vonku!
 
 Downloading %s:
 == Sťahovanie %s:

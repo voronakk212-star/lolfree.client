@@ -559,7 +559,7 @@ Deaths
 Enable game sounds
 == Activar sons del joc
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == El client DDNet necessita reiniciar-se per completar l'actualització!
 
 Show others
@@ -622,8 +622,8 @@ System message
 Enable long pain sound (used when shooting in freeze)
 == Activar el so de dolor llarg (quan dispares congelat)
 
-DDNet %s is available:
-== DDNet %s està disponible:
+lolfree.client %s is available:
+== lolfree.client %s està disponible:
 
 Updating…
 == Actualitzant…
@@ -649,7 +649,7 @@ Suicides
 Net
 == Net
 
-Loading DDNet Client
+Loading lolfree.client
 == Carregant el client DDNet
 
 FPM
@@ -706,7 +706,7 @@ Enable highlighted chat sound
 AntiPing: predict weapons
 == AntiPing: predir armes
 
-DDNet Client updated!
+lolfree.client updated!
 == El client DDNet s'ha actualitzat!
 
 Highlighted message
@@ -805,8 +805,8 @@ Video name:
 Filter connecting players
 == Filtrar els jugadors connectant-se
 
-DDNet %s is out!
-== DDNet %s ja està disponible!
+lolfree.client %s is out!
+== lolfree.client %s ja està disponible!
 
 Downloading %s:
 == Descarregant %s:

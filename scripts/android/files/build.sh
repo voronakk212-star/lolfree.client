@@ -33,7 +33,7 @@ fi
 
 APK_PACKAGE_FOLDER=$(echo "$APK_PACKAGE_NAME" | sed 's/\./\//g')
 
-sed -i "s/DDNet/${APK_BASENAME}/g" settings.gradle
+sed -i "s|rootProject.name='DDNet'|rootProject.name='${APK_BASENAME}'|g; s|rootProject.name='lolfree.client'|rootProject.name='${APK_BASENAME}'|g" settings.gradle
 
 sed -i "s/org.ddnet.client/${APK_PACKAGE_NAME}/g" build.gradle
 
@@ -49,12 +49,12 @@ sed -i "s/TW_VERSION_CODE/${TW_VERSION_CODE}/g" build.gradle
 sed -i "s/TW_VERSION_NAME/${TW_VERSION_NAME}/g" build.gradle
 
 for f in src/main/res/values*; do
-	sed -i "s/DDNet/${APK_BASENAME}/g" "$f/strings.xml"
+	sed -i "s|<string name=\"app_name\">[^<]*</string>|<string name=\"app_name\">${APK_BASENAME}</string>|g" "$f/strings.xml"
 done
 
 sed -i "s/org.ddnet.client/${APK_PACKAGE_NAME}/g" src/main/res/xml/shortcuts.xml
 
-sed -i "s/\"DDNet\"/\"${APK_BASENAME}\"/g" src/main/AndroidManifest.xml
+sed -i "s|android:value=\"DDNet\"|android:value=\"${APK_BASENAME}\"|g; s|android:value=\"lolfree.client\"|android:value=\"${APK_BASENAME}\"|g" src/main/AndroidManifest.xml
 sed -i "s/org.ddnet.client/${APK_PACKAGE_NAME}/g" src/main/AndroidManifest.xml
 
 if [ "${APK_PACKAGE_FOLDER}" != "org/ddnet/client" ]; then
@@ -62,6 +62,7 @@ if [ "${APK_PACKAGE_FOLDER}" != "org/ddnet/client" ]; then
 fi
 
 sed -i "s/org.ddnet.client/${APK_PACKAGE_NAME}/g" src/main/java/"${APK_PACKAGE_FOLDER}"/ClientActivity.java
+sed -i "s|\"DDNet\"|\"${APK_BASENAME}\"|g; s|\"lolfree.client\"|\"${APK_BASENAME}\"|g" src/main/java/"${APK_PACKAGE_FOLDER}"/ClientActivity.java
 sed -i "s/org.ddnet.client/${APK_PACKAGE_NAME}/g" src/main/java/"${APK_PACKAGE_FOLDER}"/ServerService.java
 sed -i "s/org.ddnet.client/${APK_PACKAGE_NAME}/g" proguard-rules.pro
 

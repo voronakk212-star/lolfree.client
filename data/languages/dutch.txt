@@ -517,8 +517,8 @@ Browser
 Ghost
 == Spook
 
-Loading DDNet Client
-== DDNet Client laden
+Loading lolfree.client
+== lolfree.client laden
 
 Reconnect in %d sec
 == Opnieuw verbinden in %d sec
@@ -583,8 +583,8 @@ Countries
 Types
 == Typen
 
-DDNet %s is out!
-== DDNet %s is uit!
+lolfree.client %s is out!
+== lolfree.client %s is uit!
 
 Downloading %s:
 == Downloaden %s:
@@ -592,8 +592,8 @@ Downloading %s:
 Update failed! Check log…
 == Update fout! Check log…
 
-DDNet Client updated!
-== DDNet Client is geüpdate
+lolfree.client updated!
+== lolfree.client is geüpdate
 
 Update now
 == Nu updaten
@@ -763,8 +763,8 @@ HUD
 DDNet
 == DDNet
 
-DDNet Client needs to be restarted to complete update!
-== DDNet Client moet herstart worden om de update te voltooien!
+lolfree.client needs to be restarted to complete update!
+== lolfree.client moet herstart worden om de update te voltooien!
 
 Show score
 == Laat score zien
@@ -847,8 +847,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == Laat tegellagen van achtergrondmap zien
 
-DDNet %s is available:
-== DDNet %s is beschikbaar
+lolfree.client %s is available:
+== lolfree.client %s is beschikbaar
 
 Updating…
 == Updaten…
