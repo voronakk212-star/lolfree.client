@@ -544,7 +544,7 @@ Browser
 Ghost
 == Duh
 
-Loading DDNet Client
+Loading lolfree.client
 == Učitavam DDNet klijent
 
 Reconnect in %d sec
@@ -796,7 +796,7 @@ DDNet
 Assets
 == Sredstva
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Potrebno je ponovo pokrenuti DDNet klijent da biste dovršili ažuriranje!
 
 Show score
@@ -877,8 +877,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == Prikaži slojeve pločica sa BG mape
 
-DDNet %s is available:
-== DDNet %s je dostupan:
+lolfree.client %s is available:
+== lolfree.client %s je dostupan:
 
 Update now
 == Unapredi sada
@@ -886,7 +886,7 @@ Update now
 Updating…
 == Unapređujem…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet klijent je unapređen!
 
 No updates available
@@ -932,8 +932,8 @@ Server executable not found, can't run server
 Play
 == Igraj
 
-DDNet %s is out!
-== DDNet %s je izašao!
+lolfree.client %s is out!
+== lolfree.client %s je izašao!
 
 Downloading %s:
 == Preuzimanje %s:

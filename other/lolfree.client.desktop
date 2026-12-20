@@ -1,11 +1,11 @@
 [Desktop Entry]
 Type=Application
-Name=DDNet
+Name=lolfree.client
 GenericName=Platform Game
-Exec=DDNet %u
-Icon=ddnet
+Exec=lolfree.client %u
+Icon=lolfree.client
 Terminal=false
 Keywords=game;multiplayer;
 Categories=Game;ArcadeGame;
 MimeType=x-scheme-handler/ddnet;
-Comment=Launch DDNet
+Comment=Launch lolfree.client

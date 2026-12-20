@@ -582,7 +582,7 @@ Loading demo file from storage
 Some fonts could not be loaded. Check the local console for details.
 == Unele fonturi nu au putut fi încărcate. Verificați consola pentru detalii.
 
-Loading DDNet Client
+Loading lolfree.client
 == Se încarcă client-ul DDNet
 
 Initializing components
@@ -1492,7 +1492,7 @@ DDNet
 Assets
 == Resurse
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Clientul DDNet trebuie repornit pentru a finaliza actualizarea!
 
 HUD
@@ -1771,8 +1771,8 @@ Chat command (e.g. showall 1)
 Unregister protocol and file extensions
 == Deregistrează protocolul și extensiile fișierelor
 
-DDNet %s is available:
-== DDNet %s este disponibil:
+lolfree.client %s is available:
+== lolfree.client %s este disponibil:
 
 Update now
 == Actualizează acum
@@ -1780,7 +1780,7 @@ Update now
 Updating…
 == Se actualizează…
 
-DDNet Client updated!
+lolfree.client updated!
 == Clientul DDNet a fost actualizat!
 
 No updates available
@@ -1853,8 +1853,8 @@ Server executable not found, can't run server
 Play
 == Joacă
 
-DDNet %s is out!
-== DDNet %s a fost lansat!
+lolfree.client %s is out!
+== lolfree.client %s a fost lansat!
 
 Downloading %s:
 == Descarcă %s:

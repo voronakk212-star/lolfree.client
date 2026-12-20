@@ -523,8 +523,8 @@ Browser
 Ghost
 == ゴースト
 
-Loading DDNet Client
-== DDNet Client 読み込み中
+Loading lolfree.client
+== lolfree.client 読み込み中
 
 Reconnect in %d sec
 == 再接続まであと %d 秒
@@ -838,7 +838,7 @@ DDNet
 Assets
 == 素材
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == アップデートを完了するには、DDNet クライアントの再起動が必要です。
 
 Show score
@@ -937,8 +937,8 @@ Show tiles layers from BG map
 New random timeout code
 == ランダムにタイムアウト・コードを生成
 
-DDNet %s is available:
-== DDNet %s がリリースされました。
+lolfree.client %s is available:
+== lolfree.client %s がリリースされました。
 
 Update now
 == 今すぐ更新
@@ -946,8 +946,8 @@ Update now
 Updating…
 == 更新中…
 
-DDNet Client updated!
-== DDNet Client が更新しました!
+lolfree.client updated!
+== lolfree.client が更新しました!
 
 No updates available
 == 新しいバージョンはありません
@@ -1001,8 +1001,8 @@ Editor
 Play
 == スタート
 
-DDNet %s is out!
-== DDNet %s がリリースされました！
+lolfree.client %s is out!
+== lolfree.client %s がリリースされました！
 
 Downloading %s:
 == %s をダウンロード中:

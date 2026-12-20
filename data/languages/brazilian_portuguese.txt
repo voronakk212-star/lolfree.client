@@ -523,7 +523,7 @@ Deaths
 Enable game sounds
 == Habilitar sons do jogo
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == O Cliente DDNet precisa ser reiniciado para completar a atualização!
 
 Max Screenshots
@@ -583,8 +583,8 @@ Check now
 Exclude
 == Excluir
 
-DDNet Client updated!
-== DDNet Client atualizado!
+lolfree.client updated!
+== lolfree.client atualizado!
 
 Internet
 == Internet
@@ -601,8 +601,8 @@ Automatically take statboard screenshot
 System message
 == Mensagem do sistema
 
-DDNet %s is available:
-== DDNet %s está disponível:
+lolfree.client %s is available:
+== lolfree.client %s está disponível:
 
 News
 == Novidades
@@ -640,8 +640,8 @@ Net
 Miscellaneous
 == Diversos
 
-Loading DDNet Client
-== Carregando DDNet Client
+Loading lolfree.client
+== Carregando lolfree.client
 
 FPM
 == FPM
@@ -784,8 +784,8 @@ Downloading %s:
 Filter connecting players
 == Filtrar jogadores se conectando
 
-DDNet %s is out!
-== DDNet %s está disponível!
+lolfree.client %s is out!
+== lolfree.client %s está disponível!
 
 Disconnect Dummy
 == Desconectar dummy

@@ -526,7 +526,7 @@ Browser
 Ghost
 == Kummitus
 
-Loading DDNet Client
+Loading lolfree.client
 == DDNet Kliendi laadimine
 
 Reconnect in %d sec
@@ -826,7 +826,7 @@ HUD
 DDNet
 == DDNet
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet Klient peab taaskäivitama, et uuendus lõpetada!
 
 Show score
@@ -913,8 +913,8 @@ Background
 Use current map as background
 == Kasuta praegust kaarti tagataustana
 
-DDNet %s is available:
-== DDNet %s on saadaval:
+lolfree.client %s is available:
+== lolfree.client %s on saadaval:
 
 Update now
 == Uuenda nüüd
@@ -922,7 +922,7 @@ Update now
 Updating…
 == Uuendamine…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet Klient on uuendatud!
 
 No updates available
@@ -965,8 +965,8 @@ Editor
 Play
 == Mängi
 
-DDNet %s is out!
-== DDNet %s on väljas!
+lolfree.client %s is out!
+== lolfree.client %s on väljas!
 
 Downloading %s:
 == Allalaadimine %s:

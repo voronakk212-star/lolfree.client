@@ -85,7 +85,7 @@
 ### Running the client via Emscripten
 
 -	To test the compiled code locally, run `emrun --browser firefox index.html` in the build directory.
--	To host the compiled Emscripten client, copy the `DDNet.data`, `DDNet.js`, `DDNet.wasm` and `index.html` files from the build directory to the web server.
+-	To host the compiled Emscripten client, copy the `lolfree.client.data`, `lolfree.client.js`, `lolfree.client.wasm` and `index.html` files from the build directory to the web server.
 	The file `index.html` in the build folder is copied from `other/emscripten/index.html`.
 -	You can also run `other/emscripten/server.py` to host a minimal server for testing using Python without needing to install Emscripten.
 -	When using a proper web server, enable cross-origin policies to allow the client to download its components.

@@ -3,12 +3,13 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="The DDNet client running in a web browser.">
-		<title>DDNet Web</title>
-		<link rel="icon" type="image/x-icon" href="DDNet.ico">
+		<meta name="description" content="The lolfree.client game client running in a web browser.">
+		<title>lolfree.client Web</title>
+		<link rel="icon" type="image/x-icon" href="lolfree.client.ico">
 		<style>
 		body {
-			background: url('background.png') #ccc;
+			background: url('background.png') #000;
+			color: #fff;
 			background-size: cover;
 			background-position: center center;
 			font-family: 'Arial', 'Helvetica', sans-serif;
@@ -20,31 +21,31 @@
 		}
 		h1, h2 {
 			margin: 5px 0 15px 0;
-			color: #ffa500;
+			color: #fff;
 		}
 		button {
 			height: 30px;
 			padding: 0 20px;
 			border: none;
 			border-radius: 6px;
-			background-color: #ffa500;
+			background-color: rgba(255, 255, 255, 0.18);
 			transition: background-color 0.3s linear;
 			color: #fff;
 			font-weight: bold;
 			cursor: pointer;
 		}
 		button:hover {
-			background-color: #f27400;
+			background-color: rgba(255, 255, 255, 0.32);
 		}
 		button[disabled] {
-			background-color: #965518;
+			background-color: rgba(255, 255, 255, 0.08);
 			cursor: not-allowed;
 		}
 		#controls, #output {
 			padding: 15px;
 			border-radius: 15px;
 			box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
-			background-color: rgba(255, 255, 255, 0.85);
+			background-color: rgba(0, 0, 0, 0.65);
 		}
 		#controls {
 			position: sticky;
@@ -61,9 +62,9 @@
 			width: 500px;
 			margin: 15px auto;
 			padding: 0 15px;
-			border: 2px dashed #ffa500;
+			border: 2px dashed #fff;
 			border-radius: 6px;
-			background: #ffa50020;
+			background: #ffffff10;
 			cursor: pointer;
 		}
 		#drop-target-status {
@@ -71,7 +72,7 @@
 			text-align: center;
 		}
 		#drop-target:hover, #drop-target[drop-active=true] {
-			background: #ffa50035;
+			background: #ffffff20;
 		}
 		#launch-button {
 			position: relative;
@@ -88,7 +89,7 @@
 			height: 100%;
 			border-radius: 6px;
 			transition: width 0.3s linear;
-			background: #ffa500;
+			background: #fff;
 			z-index: -1;
 		}
 		#canvas {
@@ -122,8 +123,8 @@
 	</head>
 	<body>
 		<div id="controls">
-			<h1>DDNet Web</h1>
-			<p>This is an experimental version of the <a href="https://ddnet.org/downloads/">DDNet client</a> running in a web browser.</p>
+			<h1>lolfree.client Web</h1>
+			<p>This is an experimental version of lolfree.client running in a web browser.</p>
 			<p>Connecting to most servers is currently not possible. Servers must be compiled with support for WebSockets.</p>
 			<div id="drop-target">
 				<p>You can drop a <code>.demo</code> file, <code>.map</code> file or a <code>ddnet://</code> link here, or click to select a file.
@@ -201,7 +202,7 @@
 					const oldTransition = launchButton.style.transition;
 					launchButton.style.transition = "none";
 					launchButton.disabled = false;
-					launchButtonLabel.textContent = "Start DDNet client";
+					launchButtonLabel.textContent = "Start lolfree.client";
 					launchButtonProgress.style.display = "none";
 					launchButton.offsetHeight; // Force reflow to avoid transition
 					launchButton.style.transition = oldTransition;
@@ -466,6 +467,6 @@
 				}
 			});
 		</script>
-		<script async src="DDNet.js"></script>
+		<script async src="lolfree.client.js"></script>
 	</body>
 </html> 

@@ -523,7 +523,7 @@ Browser
 Ghost
 == 고스트
 
-Loading DDNet Client
+Loading lolfree.client
 == DDNet 클라이언트 로딩 중
 
 Reconnect in %d sec
@@ -844,7 +844,7 @@ DDNet
 Assets
 == 에셋
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == 업데이트 완료를 위해 DDNet 클라이언트 재시작이 필요합니다!
 
 Show score
@@ -949,8 +949,8 @@ Run on join
 Chat command (e.g. showall 1)
 == 채팅 명령어 (예시: showall 1)
 
-DDNet %s is available:
-== DDNet %s 사용 가능:
+lolfree.client %s is available:
+== lolfree.client %s 사용 가능:
 
 Update now
 == 지금 업데이트
@@ -958,7 +958,7 @@ Update now
 Updating…
 == 업데이트 중…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet 클라이언트가 업데이트됐습니다!
 
 No updates available
@@ -1013,8 +1013,8 @@ Editor
 Play
 == 플레이
 
-DDNet %s is out!
-== DDNet %s 이(가) 공개됐습니다!
+lolfree.client %s is out!
+== lolfree.client %s 이(가) 공개됐습니다!
 
 Downloading %s:
 == %s 다운로드 중:

@@ -559,8 +559,8 @@ No updates available
 Show other players' hook collision lines
 == Показывать коллизии крюка других игроков
 
-DDNet Client needs to be restarted to complete update!
-== Перезапустите DDNet Client для завершения обновления!
+lolfree.client needs to be restarted to complete update!
+== Перезапустите lolfree.client для завершения обновления!
 
 Please use a different filename
 == Пожалуйста, используйте другое имя файла
@@ -595,8 +595,8 @@ Messages
 New random timeout code
 == Сгенерировать новый тайм-аут код
 
-Loading DDNet Client
-== Загрузка DDNet Client
+Loading lolfree.client
+== Загрузка lolfree.client
 
 Normal message
 == Обычное
@@ -610,7 +610,7 @@ Update now
 Save ghost
 == Сохранять тень
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet клиент обновлён!
 
 Highlighted message
@@ -685,8 +685,8 @@ Indicate map finish
 Unfinished map
 == Только непройденные карты
 
-DDNet %s is out!
-== Вышел DDNet %s!
+lolfree.client %s is out!
+== Вышел lolfree.client %s!
 
 Downloading %s:
 == Скачивание %s:
@@ -850,8 +850,8 @@ AntiPing: predict grenade paths
 Show tiles layers from BG map
 == Показывать тайловые слои фона
 
-DDNet %s is available:
-== Доступен DDNet %s:
+lolfree.client %s is available:
+== Доступен lolfree.client %s:
 
 Check now
 == Проверить

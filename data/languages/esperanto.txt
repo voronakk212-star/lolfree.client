@@ -4,7 +4,7 @@ Connected
 Loading map file from storage
 == Ŝargas mapdosieron el konservejo
 
-Loading DDNet Client
+Loading lolfree.client
 == Ŝargas DDNet-klienton
 
 Warning
@@ -415,7 +415,7 @@ DDNet
 Assets
 == Bildoj
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet necesas esti relanĉota por kompletigi la ĝisdatigon!
 
 You must restart the game for all settings to take effect.
@@ -436,8 +436,8 @@ Normal message
 Preview
 == Antaŭrigardo
 
-DDNet %s is available:
-== DDNet %s estas disponebla:
+lolfree.client %s is available:
+== lolfree.client %s estas disponebla:
 
 Update now
 == Ĝisdatigi nun
@@ -482,8 +482,8 @@ Editor
 Play
 == Ludi
 
-DDNet %s is out!
-== DDNet %s eldonita!
+lolfree.client %s is out!
+== lolfree.client %s eldonita!
 
 Downloading %s:
 == Elŝutado de %s:
@@ -1519,7 +1519,7 @@ Chat command (e.g. showall 1)
 Unregister protocol and file extensions
 == Malregistri protokolon kaj dosiersufikson
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet-kliento ĝisdatigita!
 
 No updates available

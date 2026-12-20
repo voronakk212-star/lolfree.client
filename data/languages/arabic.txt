@@ -544,7 +544,7 @@ Deaths
 Enable game sounds
 == ﺔﺒﻌﻟﻻﺍ ﺕﻮﺻ ﻞﻴﻌﻔﺗ
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet-Client !ﺚﻳﺪﺤﺘﻟﺍ ﻝﺎﻤﻛﻻ ﻞﻴﻐﺸﺘﻟﺍ ﺓﺩﺎﻋﻻ ﺝﺎﺘﺤﺗ
 
 Show others
@@ -574,7 +574,7 @@ Ghost
 Check now
 == ﻥﻻﺍ ﺪﻛﺄﺗ
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet-Client تحدثت!
 
 AntiPing: predict other players
@@ -595,8 +595,8 @@ Messages
 %.2f MiB
 == %.2f MiB
 
-Loading DDNet Client
-== ﻞﻴﻤﺤﺘﻟﺍ ﺭﺎﺟ DDNet Client
+Loading lolfree.client
+== ﻞﻴﻤﺤﺘﻟﺍ ﺭﺎﺟ lolfree.client
 
 Default zoom
 == ﻲﻌﻴﺒﻄﻟﺍ ﺮﻴﺒﻜﺘﻟﺍ
@@ -784,8 +784,8 @@ Hook collisions
 Fetch Info
 == ﺕﺎﻣﻮﻠﻌﻤﻟﺍ ﺭﺎﻀﺣﺍ
 
-DDNet %s is out!
-== DDNet %s ﺪﻳﺪﺟ ﺭﺍﺪﺻﺍ!
+lolfree.client %s is out!
+== lolfree.client %s ﺪﻳﺪﺟ ﺭﺍﺪﺻﺍ!
 
 Save
 == ﻆﻔﺣ
@@ -2520,7 +2520,7 @@ Chat command (e.g. showall 1)
 Unregister protocol and file extensions
 == 
 
-DDNet %s is available:
+lolfree.client %s is available:
 == 
 
 [Hertz]

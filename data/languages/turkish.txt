@@ -514,7 +514,7 @@ Browser
 Ghost
 == Hayalet
 
-Loading DDNet Client
+Loading lolfree.client
 == DDNet İstemcisi Yükleniyor
 
 Reconnect in %d sec
@@ -586,8 +586,8 @@ Countries
 Types
 == Türler
 
-DDNet %s is out!
-== DDNet %s yayınlandı!
+lolfree.client %s is out!
+== lolfree.client %s yayınlandı!
 
 Downloading %s:
 == İndiriliyor %s:
@@ -595,7 +595,7 @@ Downloading %s:
 Update failed! Check log…
 == Güncelleme başarısız oldu! Günlük dosyasını kontrol edin…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet İstemcisi güncellendi!
 
 Update now
@@ -766,7 +766,7 @@ HUD
 DDNet
 == DDNet
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Güncellemenin tamamlanabilmesi için oyunun yeniden başlatılması lazım!
 
 Show score
@@ -853,8 +853,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == Yapı katmanlarını göster
 
-DDNet %s is available:
-== DDNet %s yayınlandı:
+lolfree.client %s is available:
+== lolfree.client %s yayınlandı:
 
 Updating…
 == Güncelleniyor…

@@ -602,7 +602,7 @@ Loading demo file from storage
 Some fonts could not be loaded. Check the local console for details.
 == 
 
-Loading DDNet Client
+Loading lolfree.client
 == 
 
 Initializing components
@@ -1797,7 +1797,7 @@ Assets
 Credits
 == 
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == 
 
 HUD
@@ -2342,7 +2342,7 @@ Chat command (e.g. showall 1)
 Unregister protocol and file extensions
 == 
 
-DDNet %s is available:
+lolfree.client %s is available:
 == 
 
 Update now
@@ -2351,7 +2351,7 @@ Update now
 Updating…
 == 
 
-DDNet Client updated!
+lolfree.client updated!
 == 
 
 No updates available
@@ -2584,7 +2584,7 @@ Run server
 Play
 == 
 
-DDNet %s is out!
+lolfree.client %s is out!
 == 
 
 Downloading %s:

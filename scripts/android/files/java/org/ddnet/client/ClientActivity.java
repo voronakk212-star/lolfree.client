@@ -36,7 +36,7 @@ public class ClientActivity extends SDLActivity {
 	@Override
 	protected String[] getLibraries() {
 		return new String[] {
-			"DDNet",
+			"lolfree.client",
 		};
 	}
 
