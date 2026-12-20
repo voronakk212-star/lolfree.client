@@ -192,7 +192,7 @@ How to run the DDNet client in an emulator
 	```
 -	Once the virtual device is running, load the APK onto it:
 	```shell
-	~/Android/Sdk/platform-tools/adb install build-android-debug/DDNet.apk
+	~/Android/Sdk/platform-tools/adb install build-android-debug/lolfree.client.apk
 	```
 
 Common problems and solutions
