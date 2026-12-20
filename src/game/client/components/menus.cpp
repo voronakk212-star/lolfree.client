@@ -127,7 +127,7 @@ int CMenus::DoButton_Menu(CButtonContainer *pButtonContainer, const char *pText,
 	CUIRect Text = *pRect;
 
 	if(Checked)
-		Color = ColorRGBA(0.6f, 0.6f, 0.6f, 0.5f);
+		Color = ColorRGBA(0.25f, 0.25f, 0.25f, 0.45f);
 	Color.a *= Ui()->ButtonColorMul(pButtonContainer);
 
 	pRect->Draw(Color, Corners, Rounding);
@@ -2435,13 +2435,13 @@ void CMenus::UpdateColors()
 {
 	ms_GuiColor = ColorRGBA(0.0f, 0.0f, 0.0f, 1.0f);
 
-	ms_ColorTabbarInactiveOutgame = ColorRGBA(0.0f, 0.0f, 0.0f, 0.38f);
-	ms_ColorTabbarActiveOutgame = ColorRGBA(0.0f, 0.0f, 0.0f, 0.62f);
-	ms_ColorTabbarHoverOutgame = ColorRGBA(1.0f, 1.0f, 1.0f, 0.22f);
+	ms_ColorTabbarInactiveOutgame = ColorRGBA(0.05f, 0.05f, 0.05f, 0.28f);
+	ms_ColorTabbarActiveOutgame = ColorRGBA(0.15f, 0.15f, 0.15f, 0.42f);
+	ms_ColorTabbarHoverOutgame = ColorRGBA(1.0f, 1.0f, 1.0f, 0.25f);
 
-	ms_ColorTabbarInactiveIngame = ColorRGBA(0.0f, 0.0f, 0.0f, 0.38f);
-	ms_ColorTabbarActiveIngame = ColorRGBA(0.0f, 0.0f, 0.0f, 0.62f);
-	ms_ColorTabbarHoverIngame = ColorRGBA(1.0f, 1.0f, 1.0f, 0.22f);
+	ms_ColorTabbarInactiveIngame = ColorRGBA(0.05f, 0.05f, 0.05f, 0.28f);
+	ms_ColorTabbarActiveIngame = ColorRGBA(0.15f, 0.15f, 0.15f, 0.42f);
+	ms_ColorTabbarHoverIngame = ColorRGBA(1.0f, 1.0f, 1.0f, 0.25f);
 }
 
 void CMenus::RenderDarkOverlay()
@@ -2449,7 +2449,7 @@ void CMenus::RenderDarkOverlay()
 	const CUIRect Screen = *Ui()->Screen();
 	Graphics()->TextureClear();
 	Graphics()->QuadsBegin();
-	Graphics()->SetColor(0.0f, 0.0f, 0.0f, 0.78f);
+	Graphics()->SetColor(0.0f, 0.0f, 0.0f, 0.45f);
 	const IGraphics::CQuadItem Overlay(Screen.x, Screen.y, Screen.w, Screen.h);
 	Graphics()->QuadsDrawTL(&Overlay, 1);
 	Graphics()->QuadsEnd();
