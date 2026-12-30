@@ -2434,14 +2434,15 @@ void CMenus::OnRender()
 void CMenus::UpdateColors()
 {
 	ms_GuiColor = ColorRGBA(0.0f, 0.0f, 0.0f, 1.0f);
+	const ColorRGBA AccentColor = color_cast<ColorRGBA>(ColorHSLA(g_Config.m_ClLolfreeAccentColor, false));
 
 	ms_ColorTabbarInactiveOutgame = ColorRGBA(0.05f, 0.05f, 0.05f, 0.28f);
 	ms_ColorTabbarActiveOutgame = ColorRGBA(0.15f, 0.15f, 0.15f, 0.42f);
-	ms_ColorTabbarHoverOutgame = ColorRGBA(1.0f, 1.0f, 1.0f, 0.25f);
+	ms_ColorTabbarHoverOutgame = AccentColor.WithAlpha(0.25f);
 
 	ms_ColorTabbarInactiveIngame = ColorRGBA(0.05f, 0.05f, 0.05f, 0.28f);
 	ms_ColorTabbarActiveIngame = ColorRGBA(0.15f, 0.15f, 0.15f, 0.42f);
-	ms_ColorTabbarHoverIngame = ColorRGBA(1.0f, 1.0f, 1.0f, 0.25f);
+	ms_ColorTabbarHoverIngame = AccentColor.WithAlpha(0.25f);
 }
 
 void CMenus::RenderDarkOverlay()
@@ -2449,7 +2450,7 @@ void CMenus::RenderDarkOverlay()
 	const CUIRect Screen = *Ui()->Screen();
 	Graphics()->TextureClear();
 	Graphics()->QuadsBegin();
-	Graphics()->SetColor(0.0f, 0.0f, 0.0f, 0.45f);
+	Graphics()->SetColor(0.0f, 0.0f, 0.0f, g_Config.m_ClLolfreeOverlayAlpha / 100.0f);
 	const IGraphics::CQuadItem Overlay(Screen.x, Screen.y, Screen.w, Screen.h);
 	Graphics()->QuadsDrawTL(&Overlay, 1);
 	Graphics()->QuadsEnd();
