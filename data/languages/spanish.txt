@@ -520,7 +520,7 @@ Browser
 Ghost
 == Fantasma
 
-Loading DDNet Client
+Loading lolfree.client
 == Cargando el cliente DDNet
 
 Reconnect in %d sec
@@ -586,8 +586,8 @@ Countries
 Types
 == Tipos
 
-DDNet %s is out!
-== ¡DDNet %s ya está disponible!
+lolfree.client %s is out!
+== ¡lolfree.client %s ya está disponible!
 
 Downloading %s:
 == Descargando %s:
@@ -595,7 +595,7 @@ Downloading %s:
 Update failed! Check log…
 == ¡Actualización fallida! Comprueba el registro…
 
-DDNet Client updated!
+lolfree.client updated!
 == ¡Cliente DDNet actualizado!
 
 Update now
@@ -763,7 +763,7 @@ HUD
 DDNet
 == DDNet
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == ¡El Cliente DDNet debe reiniciarse para completar la actualización!
 
 Show score
@@ -847,8 +847,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == Mostrar capas de tiles del mapa de fondo
 
-DDNet %s is available:
-== DDNet %s está disponible:
+lolfree.client %s is available:
+== lolfree.client %s está disponible:
 
 Updating…
 == Actualizando…

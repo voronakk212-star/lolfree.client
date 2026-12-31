@@ -61,7 +61,7 @@ void runServer()
 	NSArray *pArguments = [NSArray new];
 
 	NSAlert *pAlert = [[[NSAlert alloc] init] autorelease];
-	[pAlert setMessageText: @"Run DDNet Server"];
+	[pAlert setMessageText: @"Run lolfree.client Server"];
 	[pAlert addButtonWithTitle: @"Use default config"];
 	[pAlert addButtonWithTitle: @"Select config"];
 	[pAlert addButtonWithTitle: @"Cancel"];
@@ -97,7 +97,7 @@ void runServer()
 		backing: NSBackingStoreBuffered
 		defer: NO];
 
-	[pWindow setTitle: @"DDNet Server"];
+	[pWindow setTitle: @"lolfree.client Server"];
 
 	pView = [[[ServerView alloc] initWithFrame: GraphicsRect] autorelease];
 	[pView setEditable: NO];

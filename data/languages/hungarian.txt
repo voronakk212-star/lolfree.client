@@ -535,7 +535,7 @@ Deaths
 Enable game sounds
 == Játék hangok engedélyezése
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Újra kell indítani a DDNet Klienst a frissítés befejezéséhez!
 
 Show others
@@ -607,8 +607,8 @@ System message
 Enable long pain sound (used when shooting in freeze)
 == Hosszú fájdalom hang lejátszása (mikor a játékos lő, ha lefagyott)
 
-DDNet %s is available:
-== DDNet %s verzió elérhető
+lolfree.client %s is available:
+== lolfree.client %s verzió elérhető
 
 Updating…
 == Frissítés…
@@ -637,7 +637,7 @@ Player country:
 Net
 == Net
 
-Loading DDNet Client
+Loading lolfree.client
 == DDNet Kliens betöltése
 
 FPM
@@ -703,7 +703,7 @@ Enable highlighted chat sound
 AntiPing: predict weapons
 == Antiping: fegyverek előre kiszámolása
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet Kliens frissítve van!
 
 Highlighted message
@@ -829,8 +829,8 @@ Successfully saved the replay!
 Zoom out
 == Kicsinyítés
 
-DDNet %s is out!
-== DDNet %s elérhető!
+lolfree.client %s is out!
+== lolfree.client %s elérhető!
 
 Statboard
 == Státusztábla

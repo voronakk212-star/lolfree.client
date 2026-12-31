@@ -565,7 +565,9 @@ void CHud::RenderTextInfo()
 		TextRender()->SetRenderFlags(OldFlags);
 		if(m_FPSTextContainerIndex.Valid())
 		{
-			TextRender()->RenderTextContainer(m_FPSTextContainerIndex, TextRender()->DefaultTextColor(), TextRender()->DefaultTextOutlineColor());
+			const ColorRGBA FpsColor = color_cast<ColorRGBA>(ColorHSLA(g_Config.m_ClLolfreeAccentColor, false)).WithAlpha(g_Config.m_ClLolfreeFpsAlpha / 100.0f);
+			const ColorRGBA FpsOutlineColor = TextRender()->DefaultTextOutlineColor().WithAlpha(g_Config.m_ClLolfreeFpsAlpha / 100.0f);
+			TextRender()->RenderTextContainer(m_FPSTextContainerIndex, FpsColor, FpsOutlineColor);
 		}
 	}
 	if(g_Config.m_ClShowpred && Client()->State() != IClient::STATE_DEMOPLAYBACK)

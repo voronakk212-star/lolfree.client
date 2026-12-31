@@ -517,7 +517,7 @@ Browser
 Ghost
 == Skygge
 
-Loading DDNet Client
+Loading lolfree.client
 == Laster DDNet-klient
 
 Reconnect in %d sec
@@ -583,8 +583,8 @@ Countries
 Types
 == Typer
 
-DDNet %s is out!
-== DDNet %s er ute!
+lolfree.client %s is out!
+== lolfree.client %s er ute!
 
 Downloading %s:
 == Laster ned %s:
@@ -592,7 +592,7 @@ Downloading %s:
 Update failed! Check log…
 == Oppdatering mislyktes! Sjekk logg…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet-klient oppdatert!
 
 Update now
@@ -763,7 +763,7 @@ HUD
 DDNet
 == DDNet
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet-klienten må restartes for å fullføre oppdatering!
 
 Show score
@@ -847,8 +847,8 @@ Show other players' hook collision lines
 Show tiles layers from BG map
 == Vis tile-lag fra BG-bane
 
-DDNet %s is available:
-== DDNet %s er tilgjengelig:
+lolfree.client %s is available:
+== lolfree.client %s er tilgjengelig:
 
 Updating…
 == Oppdaterer…

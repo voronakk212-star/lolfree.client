@@ -533,7 +533,7 @@ Connected
 Loading map file from storage
 == Загрузка файла карты са сховішча
 
-Loading DDNet Client
+Loading lolfree.client
 == Загрузка кліента DDNet
 
 Why are you slowmo replaying to read this?
@@ -1105,7 +1105,7 @@ DDNet
 Assets
 == Тэкстуры
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Патрабуецца перазапусціць кліент DDnet для завяршэння абнаўлення!
 
 HUD
@@ -1324,8 +1324,8 @@ Chat command (e.g. showall 1)
 Unregister protocol and file extensions
 == Незарэгістраваны пратакол і пашырэнні файлаў
 
-DDNet %s is available:
-== Даступны DDNet %s:
+lolfree.client %s is available:
+== Даступны lolfree.client %s:
 
 Update now
 == Абнавіць зараз
@@ -1333,7 +1333,7 @@ Update now
 Updating…
 == Абнаўленне…
 
-DDNet Client updated!
+lolfree.client updated!
 == Кліент DDNet абнаўлён!
 
 No updates available
@@ -1397,8 +1397,8 @@ Editor
 Play
 == Гуляць
 
-DDNet %s is out!
-== Выйшаў DDNet %s!
+lolfree.client %s is out!
+== Выйшаў lolfree.client %s!
 
 Downloading %s:
 == Спампоўка %s:

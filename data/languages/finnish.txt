@@ -526,7 +526,7 @@ Browser
 Ghost
 == Haamu
 
-Loading DDNet Client
+Loading lolfree.client
 == Ladataan DDNet-asiakasta
 
 Reconnect in %d sec
@@ -826,7 +826,7 @@ HUD
 DDNet
 == DDNet
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet-asiakas täytyy käynnistää uudelleen latauksen viimeistelemiseksi
 
 Show score
@@ -913,8 +913,8 @@ Background
 Use current map as background
 == Käytä nykyistä kenttää taustana
 
-DDNet %s is available:
-== DDNet %s on saatavilla:
+lolfree.client %s is available:
+== lolfree.client %s on saatavilla:
 
 Update now
 == Päivitä nyt
@@ -922,7 +922,7 @@ Update now
 Updating…
 == Päivitetään…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet-asiakas on päivitetty!
 
 No updates available
@@ -965,8 +965,8 @@ Editor
 Play
 == Pelaa
 
-DDNet %s is out!
-== DDNet %s on julkaistu!
+lolfree.client %s is out!
+== lolfree.client %s on julkaistu!
 
 Downloading %s:
 == Päivitetään %s:

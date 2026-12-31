@@ -520,7 +520,7 @@ Browser
 Ghost
 == Spøgelse
 
-Loading DDNet Client
+Loading lolfree.client
 == Indlæser DDNet Klient
 
 Reconnect in %d sec
@@ -811,7 +811,7 @@ DDNet
 Assets
 == Assets
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet Klient skal genstartes for at fuldføre opdateringen!
 
 Show score
@@ -904,8 +904,8 @@ Use current map as background
 Show tiles layers from BG map
 == Vis fliselag fra baggrundsbanen
 
-DDNet %s is available:
-== DDNet %s er tilgængelig:
+lolfree.client %s is available:
+== lolfree.client %s er tilgængelig:
 
 Update now
 == Opdater nu
@@ -913,7 +913,7 @@ Update now
 Updating…
 == Opdaterer…
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet Klient opdateret!
 
 No updates available
@@ -965,8 +965,8 @@ Editor
 Play
 == Spil
 
-DDNet %s is out!
-== DDNet %s er ude!
+lolfree.client %s is out!
+== lolfree.client %s er ude!
 
 Downloading %s:
 == Downloader %s:

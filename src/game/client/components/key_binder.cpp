@@ -3,8 +3,11 @@
 #include "key_binder.h"
 
 #include <base/color.h>
+#include <base/str.h>
+#include <base/time.h>
 
 #include <engine/font_icons.h>
+#include <engine/shared/config.h>
 
 #include <game/client/components/binds.h>
 #include <game/client/gameclient.h>
@@ -47,6 +50,7 @@ CKeyBinder::CKeyReaderResult CKeyBinder::DoKeyReader(CButtonContainer *pReaderBu
 	if(ButtonResult == 1 || Activate)
 	{
 		m_pKeyReaderId = pReaderButton;
+		m_pConfirmedKeyReaderId = nullptr;
 		m_TakeKey = true;
 		m_Key = std::nullopt;
 	}
@@ -64,6 +68,8 @@ CKeyBinder::CKeyReaderResult CKeyBinder::DoKeyReader(CButtonContainer *pReaderBu
 		else
 		{
 			Result.m_Bind = m_Key.value();
+			m_pConfirmedKeyReaderId = pReaderButton;
+			m_BindConfirmationTime = time_get_nanoseconds();
 		}
 		m_pKeyReaderId = nullptr;
 		m_Key = std::nullopt;
@@ -84,7 +90,14 @@ CKeyBinder::CKeyReaderResult CKeyBinder::DoKeyReader(CButtonContainer *pReaderBu
 		GameClient()->m_Binds.GetKeyBindName(Result.m_Bind.m_Key, Result.m_Bind.m_ModifierMask, aBuf, sizeof(aBuf));
 	}
 
-	const ColorRGBA Color = m_pKeyReaderId == pReaderButton && m_TakeKey ? ColorRGBA(0.0f, 1.0f, 0.0f, 0.4f) : ColorRGBA(1.0f, 1.0f, 1.0f, 0.5f * Ui()->ButtonColorMul(pReaderButton));
+	if(m_pConfirmedKeyReaderId == pReaderButton && time_get_nanoseconds() - m_BindConfirmationTime < std::chrono::milliseconds(g_Config.m_ClLolfreeBindConfirmMs))
+	{
+		char aKeyName[64];
+		str_copy(aKeyName, aBuf);
+		str_format(aBuf, sizeof(aBuf), "%s: %s", aKeyName, Localize("Enabled", "Auto camera"));
+	}
+
+	const ColorRGBA Color = m_pKeyReaderId == pReaderButton && m_TakeKey ? ColorRGBA(0.0f, 1.0f, 0.0f, 0.4f) : ColorRGBA(0.1f, 0.1f, 0.1f, 0.35f * Ui()->ButtonColorMul(pReaderButton));
 	KeyReaderButton.Draw(Color, IGraphics::CORNER_L, 5.0f);
 	CUIRect Label;
 	KeyReaderButton.HMargin(1.0f, &Label);

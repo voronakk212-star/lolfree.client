@@ -32,7 +32,7 @@ jobs:
     - name: Install Vulkan SDK
       uses: humbletim/install-vulkan-sdk@v1.2
       with:
-        version: 1.3.296.0
+        version: 1.4.370.0
         cache: true
 
     - name: Cache Rust dependencies
@@ -59,7 +59,7 @@ jobs:
       run: |
         cd clang-sanitizer
         set +e
-        ./DDNet "cl_download_skins 0;quit"
+        ./lolfree.client "cl_download_skins 0;quit"
         client_result=$?
         ./DDNet-Server shutdown
         server_result=$?

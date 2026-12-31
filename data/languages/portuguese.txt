@@ -550,7 +550,7 @@ Deaths
 Enable game sounds
 == Ativar os sons do jogo
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == O cliente DDNet precisa de ser reiniciado para completar a atualização!
 
 Show others
@@ -604,8 +604,8 @@ Automatically take statboard screenshot
 System message
 == Mensagem do sistema
 
-DDNet %s is available:
-== DDNet %s está disponível:
+lolfree.client %s is available:
+== lolfree.client %s está disponível:
 
 Updating…
 == A atualizar…
@@ -622,7 +622,7 @@ New random timeout code
 Suicides
 == Suicídios
 
-Loading DDNet Client
+Loading lolfree.client
 == A carregar o cliente DDNet
 
 Default zoom
@@ -670,7 +670,7 @@ Enable highlighted chat sound
 AntiPing: predict weapons
 == AntiPing: prever as armas
 
-DDNet Client updated!
+lolfree.client updated!
 == Cliente DDNet atualizado!
 
 Highlighted message
@@ -1887,8 +1887,8 @@ Run server
 Play
 == Jogar
 
-DDNet %s is out!
-== DDNet %s está disponível!
+lolfree.client %s is out!
+== lolfree.client %s está disponível!
 
 Downloading %s:
 == A transferir %s:

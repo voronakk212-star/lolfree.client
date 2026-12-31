@@ -24,12 +24,12 @@
 #include <game/client/ui_listbox.h>
 #include <game/localization.h>
 
-static constexpr ColorRGBA HIGHLIGHTED_TEXT_COLOR = ColorRGBA(0.4f, 0.4f, 1.0f, 1.0f);
+static constexpr ColorRGBA HIGHLIGHTED_TEXT_COLOR = ColorRGBA(0.85f, 0.85f, 0.85f, 1.0f);
 
 static ColorRGBA PlayerBackgroundColor(bool Friend, bool Clan, bool Afk, bool InSelectedServer, bool Inside)
 {
-	static const ColorRGBA COLORS[] = {ColorRGBA(0.5f, 1.0f, 0.5f), ColorRGBA(0.4f, 0.4f, 1.0f), ColorRGBA(0.75f, 0.75f, 0.75f)};
-	static const ColorRGBA COLORS_AFK[] = {ColorRGBA(1.0f, 1.0f, 0.5f), ColorRGBA(0.4f, 0.75f, 1.0f), ColorRGBA(0.6f, 0.6f, 0.6f)};
+	static const ColorRGBA COLORS[] = {ColorRGBA(0.5f, 0.5f, 0.5f), ColorRGBA(0.4f, 0.4f, 0.4f), ColorRGBA(0.75f, 0.75f, 0.75f)};
+	static const ColorRGBA COLORS_AFK[] = {ColorRGBA(0.8f, 0.8f, 0.8f), ColorRGBA(0.6f, 0.6f, 0.6f), ColorRGBA(0.6f, 0.6f, 0.6f)};
 	int i;
 	if(Friend)
 		i = 0;

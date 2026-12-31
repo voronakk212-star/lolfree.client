@@ -18,7 +18,7 @@
 
 void CGameContext::ConInfo(IConsole::IResult *pResult, void *pUserData)
 {
-	log_info("chatresp", "DDraceNetwork Mod. Version: " GAME_VERSION);
+	log_info("chatresp", "lolfree.client Mod. Version: " GAME_VERSION);
 	if(GIT_SHORTREV_HASH)
 	{
 		char aBuf[64];

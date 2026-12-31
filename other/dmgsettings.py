@@ -21,7 +21,7 @@ def read_plist(path):
 # .. Useful stuff ..............................................................
 server_enabled = 'server' in defines
 
-application_client = defines.get('client', 'DDNet.app')
+application_client = defines.get('client', 'lolfree.client.app')
 appname_client = os.path.basename(application_client)
 if server_enabled:
 	application_server = defines.get('server', 'DDNet-Server.app')
@@ -40,10 +40,10 @@ def icon_from_app(app_path):
 # .. Basics ....................................................................
 
 # Uncomment to override the output filename
-# filename = 'DDNet.dmg'
+# filename = 'lolfree.client.dmg'
 
 # Uncomment to override the output volume name
-# volume_name = 'DDNet'
+# volume_name = 'lolfree.client'
 
 # Volume format (see hdiutil create -help)
 format = defines.get('format', 'ULMO')

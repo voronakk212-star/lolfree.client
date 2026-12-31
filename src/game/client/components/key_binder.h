@@ -7,6 +7,8 @@
 #include <game/client/components/binds.h>
 #include <game/client/ui.h>
 
+#include <chrono>
+
 // component to fetch keypresses, override all other input
 class CKeyBinder : public CComponent
 {
@@ -27,6 +29,8 @@ public:
 
 private:
 	const CButtonContainer *m_pKeyReaderId = nullptr;
+	const CButtonContainer *m_pConfirmedKeyReaderId = nullptr;
+	std::chrono::nanoseconds m_BindConfirmationTime{0};
 	bool m_TakeKey = false;
 	std::optional<CBindSlot> m_Key;
 };

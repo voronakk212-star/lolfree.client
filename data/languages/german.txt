@@ -556,7 +556,7 @@ Deaths
 Enable game sounds
 == Ton im Spiel aktivieren
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == Der DDNet-Client muss neu gestartet werden, um das Update abzuschließen!
 
 Show others
@@ -586,7 +586,7 @@ Ghost
 Check now
 == Aktualisieren
 
-DDNet Client updated!
+lolfree.client updated!
 == Der DDNet-Client wurde aktualisiert!
 
 AntiPing: predict other players
@@ -595,8 +595,8 @@ AntiPing: predict other players
 System message
 == Server-Nachricht
 
-DDNet %s is available:
-== DDNet %s verfügbar:
+lolfree.client %s is available:
+== lolfree.client %s verfügbar:
 
 Updating…
 == Aktualisieren…
@@ -610,7 +610,7 @@ Messages
 %.2f MiB
 == %.2f MiB
 
-Loading DDNet Client
+Loading lolfree.client
 == DDNet-Client laden
 
 Default zoom
@@ -808,8 +808,8 @@ Hook collision line opacity
 Fetch Info
 == Neu laden
 
-DDNet %s is out!
-== DDNet %s ist da!
+lolfree.client %s is out!
+== lolfree.client %s ist da!
 
 Save
 == Speichern

@@ -145,7 +145,7 @@ jobs:
     - name: Install Vulkan SDK
       uses: humbletim/install-vulkan-sdk@v1.2
       with:
-        version: 1.3.296.0
+        version: 1.4.370.0
         cache: true
 
     - name: Cache Rust dependencies
@@ -285,7 +285,7 @@ jobs:
       if: steps.integration_test.outcome == 'failure' || steps.integration_test_valgrind.outcome == 'failure'
       uses: actions/upload-artifact@v6
       with:
-        name: ddnet-${{ matrix.name }}-integration-test-results
+        name: lolfree-client-${{ matrix.name }}-integration-test-results
         path: headless/integration_*
         if-no-files-found: error
 
@@ -327,7 +327,7 @@ jobs:
     - name: Upload Artifacts
       uses: actions/upload-artifact@v6
       with:
-        name: ddnet-${{ matrix.name }}
+        name: lolfree-client-${{ matrix.name }}
         path: release/artifacts
 
   build-android:
@@ -360,7 +360,7 @@ jobs:
     - name: Install Vulkan SDK
       uses: humbletim/install-vulkan-sdk@v1.2
       with:
-        version: 1.3.296.0
+        version: 1.4.370.0
         cache: true
 
     - name: Cache Rust dependencies
@@ -381,14 +381,14 @@ jobs:
         export ANDROID_HOME="/home/runner/Android/Sdk"
         unset ANDROID_SDK_ROOT
         export PATH=/home/runner/cmake/bin:$PATH
-        scripts/android/cmake_android.sh all DDNet org.ddnet.client Release build-android
+        scripts/android/cmake_android.sh all lolfree.client org.ddnet.client Release build-android
         mkdir artifacts
-        mv build-android/DDNet.apk artifacts
+        mv build-android/lolfree.client.apk artifacts
 
     - name: Upload Artifacts
       uses: actions/upload-artifact@v6
       with:
-        name: ddnet-android
+        name: lolfree-client-android
         path: artifacts
 
   build-emscripten:
@@ -454,7 +454,7 @@ jobs:
     - name: Upload Artifacts
       uses: actions/upload-artifact@v6
       with:
-        name: ddnet-emscripten
+        name: lolfree-client-emscripten
         path: artifacts
 
   build-ios:
@@ -479,35 +479,35 @@ jobs:
           workspaces: ./
 
     - name: Build iOS simulator app in debug mode
-      run: scripts/ios/cmake_ios.sh sim-arm64 DDNet org.ddnet.client Debug build-ios-sim
+      run: scripts/ios/cmake_ios.sh sim-arm64 lolfree.client client.lolfree.app Debug build-ios-sim
 
     - name: Smoke test iOS simulator app in debug mode
       timeout-minutes: 15
       run: |
         UDID=$(xcrun simctl list devices available -j | python3 -c 'import json,sys; print(next(device["udid"] for devices in json.load(sys.stdin)["devices"].values() for device in devices if "iPhone" in device["name"]))')
         xcrun simctl bootstatus "$UDID" -b
-        xcrun simctl install "$UDID" build-ios-sim/Debug-iphonesimulator/DDNet.app
-        xcrun simctl launch --console-pty "$UDID" org.ddnet.client quit > simulator-console.log 2>&1
+        xcrun simctl install "$UDID" build-ios-sim/Debug-iphonesimulator/lolfree.client.app
+        xcrun simctl launch --console-pty "$UDID" client.lolfree.app quit > simulator-console.log 2>&1
         cat simulator-console.log
         grep -q "config: saved to settings_ddnet.cfg" simulator-console.log
 
     - name: Build iOS device app in release mode
-      run: scripts/ios/cmake_ios.sh device DDNet org.ddnet.client Release build-ios-device
+      run: scripts/ios/cmake_ios.sh device lolfree.client client.lolfree.app Release build-ios-device
 
     - name: Package
       run: |
         mkdir artifacts
         # Zip the app bundles, as the artifact upload does not keep the executable bit.
         cd build-ios-sim/Debug-iphonesimulator
-        zip -qry ../../artifacts/DDNet-simulator.zip DDNet.app
+        zip -qry ../../artifacts/lolfree.client-simulator.zip lolfree.client.app
         cd ../..
         # The app is unsigned, so it has to be signed before it can be installed.
         mkdir Payload
-        mv build-ios-device/Release-iphoneos/DDNet.app Payload
-        zip -qry artifacts/DDNet.ipa Payload
+        mv build-ios-device/Release-iphoneos/lolfree.client.app Payload
+        zip -qry artifacts/lolfree.client.ipa Payload
 
     - name: Upload Artifacts
       uses: actions/upload-artifact@v6
       with:
-        name: ddnet-ios
+        name: lolfree-client-ios
         path: artifacts

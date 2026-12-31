@@ -586,7 +586,7 @@ Enable server message sound
 Show votes window after voting
 == Visa röstnings fönster efter röstning
 
-DDNet Client needs to be restarted to complete update!
+lolfree.client needs to be restarted to complete update!
 == DDNet Klienten behövs startas om för att genomföra uppdateringen!
 
 Kill
@@ -676,8 +676,8 @@ FPM
 System message
 == System meddelande
 
-DDNet %s is available:
-== DDNet %s har släppts:
+lolfree.client %s is available:
+== lolfree.client %s har släppts:
 
 Markers
 == Markeringar
@@ -775,7 +775,7 @@ Demo
 Show only chat messages from friends
 == Visa bara chatt meddelanden från kompisar
 
-DDNet Client updated!
+lolfree.client updated!
 == DDNet Klienten uppdaterades!
 
 Converse
@@ -832,8 +832,8 @@ Save the best demo of each race
 Frags
 == Frags
 
-DDNet %s is out!
-== DDNet %s har släppts!
+lolfree.client %s is out!
+== lolfree.client %s har släppts!
 
 Highlighted message
 == Betona meddelande
@@ -862,7 +862,7 @@ Enable regular chat sound
 Gameplay
 == Spelet
 
-Loading DDNet Client
+Loading lolfree.client
 == Laddar DDNet Klienten
 
 Show HUD

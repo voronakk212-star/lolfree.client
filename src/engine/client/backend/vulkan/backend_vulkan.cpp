@@ -16,6 +16,8 @@
 #include <engine/shared/localization.h>
 #include <engine/storage.h>
 
+#include <game/version.h>
+
 #include <SDL_video.h>
 #include <SDL_vulkan.h>
 #include <vulkan/vk_platform.h>
@@ -3676,9 +3678,9 @@ public:
 		VkApplicationInfo VKAppInfo = {};
 		VKAppInfo.sType = VK_STRUCTURE_TYPE_APPLICATION_INFO;
 		VKAppInfo.pNext = nullptr;
-		VKAppInfo.pApplicationName = "DDNet";
+		VKAppInfo.pApplicationName = GAME_NAME;
 		VKAppInfo.applicationVersion = 1;
-		VKAppInfo.pEngineName = "DDNet-Vulkan";
+		VKAppInfo.pEngineName = GAME_NAME "-Vulkan";
 		VKAppInfo.engineVersion = 1;
 		VKAppInfo.apiVersion = VK_API_VERSION_1_1;
 
