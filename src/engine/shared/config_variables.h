@@ -235,8 +235,11 @@ MACRO_CONFIG_INT(UiControllerSens, ui_controller_sens, 100, 1, 100000, CFGFLAG_S
 MACRO_CONFIG_INT(UiSmoothScrollTime, ui_smooth_scroll_time, 500, 0, 5000, CFGFLAG_CLIENT | CFGFLAG_SAVE, "Time of smooth scrolling animation in menus/editor in ms (0 for off)")
 
 MACRO_CONFIG_COL(UiColor, ui_color, 0xFF000000, CFGFLAG_CLIENT | CFGFLAG_SAVE | CFGFLAG_COLALPHA, "Interface color") // 0 0 0 255 hasalpha
-MACRO_CONFIG_COL(ClLolfreeAccentColor, cl_lolfree_accent_color, 0xFFFFFF, CFGFLAG_CLIENT | CFGFLAG_SAVE, "LOLFREE accent color")
+MACRO_CONFIG_COL(ClLolfreeAccentColor, cl_lolfree_accent_color, 0xFF69B4, CFGFLAG_CLIENT | CFGFLAG_SAVE, "LOLFREE accent color")
 MACRO_CONFIG_INT(ClLolfreeOverlayAlpha, cl_lolfree_overlay_alpha, 45, 0, 100, CFGFLAG_CLIENT | CFGFLAG_SAVE, "LOLFREE menu overlay opacity")
+MACRO_CONFIG_INT(ClUiScale, cl_ui_scale, 100, 50, 200, CFGFLAG_CLIENT | CFGFLAG_SAVE, "UI scale in percent")
+MACRO_CONFIG_INT(ClLolfreeFpsAlpha, cl_lolfree_fps_alpha, 100, 0, 100, CFGFLAG_CLIENT | CFGFLAG_SAVE, "LOLFREE FPS opacity")
+MACRO_CONFIG_INT(ClLolfreeBindConfirmMs, cl_lolfree_bind_confirm_ms, 2000, 500, 5000, CFGFLAG_CLIENT | CFGFLAG_SAVE, "LOLFREE key bind confirmation duration")
 
 MACRO_CONFIG_INT(UiColorizePing, ui_colorize_ping, 1, 0, 1, CFGFLAG_CLIENT | CFGFLAG_SAVE, "Highlight ping")
 MACRO_CONFIG_INT(UiColorizeGametype, ui_colorize_gametype, 1, 0, 1, CFGFLAG_CLIENT | CFGFLAG_SAVE, "Highlight gametype")

@@ -7,6 +7,7 @@
 #include <base/time.h>
 
 #include <engine/font_icons.h>
+#include <engine/shared/config.h>
 
 #include <game/client/components/binds.h>
 #include <game/client/gameclient.h>
@@ -89,7 +90,7 @@ CKeyBinder::CKeyReaderResult CKeyBinder::DoKeyReader(CButtonContainer *pReaderBu
 		GameClient()->m_Binds.GetKeyBindName(Result.m_Bind.m_Key, Result.m_Bind.m_ModifierMask, aBuf, sizeof(aBuf));
 	}
 
-	if(m_pConfirmedKeyReaderId == pReaderButton && time_get_nanoseconds() - m_BindConfirmationTime < std::chrono::seconds(2))
+	if(m_pConfirmedKeyReaderId == pReaderButton && time_get_nanoseconds() - m_BindConfirmationTime < std::chrono::milliseconds(g_Config.m_ClLolfreeBindConfirmMs))
 	{
 		char aKeyName[64];
 		str_copy(aKeyName, aBuf);

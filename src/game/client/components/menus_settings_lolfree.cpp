@@ -50,52 +50,46 @@ void CMenus::RenderSettingsLolfree(CUIRect MainView)
 		DoLine_ColorPicker(&s_UiColorResetId, 25.0f, 13.0f, 5.0f, &LeftView, Localize("UI Color"), &g_Config.m_UiColor, ColorRGBA(0.0f, 0.0f, 0.0f, 1.0f), false, nullptr, true);
 
 		static CButtonContainer s_AccentColorResetId;
-		DoLine_ColorPicker(&s_AccentColorResetId, 25.0f, 13.0f, 5.0f, &LeftView, "LOLFREE", &g_Config.m_ClLolfreeAccentColor, ColorRGBA(1.0f, 1.0f, 1.0f, 1.0f), false);
+		DoLine_ColorPicker(&s_AccentColorResetId, 25.0f, 13.0f, 5.0f, &LeftView, "LOLFREE", &g_Config.m_ClLolfreeAccentColor, ColorRGBA(1.0f, 0.41f, 0.71f, 1.0f), false);
 
 		RightView.HSplitTop(25.0f, &Button, &RightView);
 		Ui()->DoScrollbarOption(&g_Config.m_ClLolfreeOverlayAlpha, &g_Config.m_ClLolfreeOverlayAlpha, &Button, Localize("Opacity"), 0, 100, &CUi::ms_LinearScrollbarScale, 0u, "%");
+
+		RightView.HSplitTop(5.0f, nullptr, &RightView);
+		RightView.HSplitTop(25.0f, &Button, &RightView);
+		Ui()->DoScrollbarOption(&g_Config.m_ClUiScale, &g_Config.m_ClUiScale, &Button, "UI Scale", 50, 200, &CUi::ms_LinearScrollbarScale, 0u, "%");
 	}
 	else if(s_CurTab == LOLFREE_TAB_GAMEPLAY)
 	{
 		MainView.VSplitMid(&LeftView, &RightView, 20.0f);
 
-		DoButton_CheckBoxAutoVMarginAndSet(&g_Config.m_ClShowhud, Localize("Show ingame HUD"), &g_Config.m_ClShowhud, &LeftView, 20.0f);
-		DoButton_CheckBoxAutoVMarginAndSet(&g_Config.m_ClShowhudHealthAmmo, Localize("Show health, shields and ammo"), &g_Config.m_ClShowhudHealthAmmo, &LeftView, 20.0f);
-		DoButton_CheckBoxAutoVMarginAndSet(&g_Config.m_ClShowhudScore, Localize("Show score"), &g_Config.m_ClShowhudScore, &LeftView, 20.0f);
-		DoButton_CheckBoxAutoVMarginAndSet(&g_Config.m_ClShowfps, Localize("Show FPS"), &g_Config.m_ClShowfps, &LeftView, 20.0f);
+		static CButtonContainer s_FpsColorResetId;
+		DoLine_ColorPicker(&s_FpsColorResetId, 25.0f, 13.0f, 5.0f, &LeftView, "FPS Color", &g_Config.m_ClLolfreeAccentColor, ColorRGBA(1.0f, 0.41f, 0.71f, 1.0f), false);
 
-		DoButton_CheckBoxAutoVMarginAndSet(&g_Config.m_ClShowhudDDRace, Localize("Show DDRace HUD"), &g_Config.m_ClShowhudDDRace, &RightView, 20.0f);
-		DoButton_CheckBoxAutoVMarginAndSet(&g_Config.m_ClShowhudJumpsIndicator, Localize("Show jumps indicator"), &g_Config.m_ClShowhudJumpsIndicator, &RightView, 20.0f);
-		DoButton_CheckBoxAutoVMarginAndSet(&g_Config.m_ClShowLocalTimeAlways, Localize("Show local time always"), &g_Config.m_ClShowLocalTimeAlways, &RightView, 20.0f);
+		RightView.HSplitTop(25.0f, &Button, &RightView);
+		Ui()->DoScrollbarOption(&g_Config.m_ClLolfreeFpsAlpha, &g_Config.m_ClLolfreeFpsAlpha, &Button, Localize("Opacity"), 0, 100, &CUi::ms_LinearScrollbarScale, 0u, "%");
 	}
 	else if(s_CurTab == LOLFREE_TAB_MISC)
 	{
-		static CButtonContainer s_aMiscButtons[3];
-		const char *apLabels[] = {Localize("Controls"), Localize("Language"), Localize("Credits")};
-		const int aPages[] = {SETTINGS_CONTROLS, SETTINGS_LANGUAGE, SETTINGS_CREDITS};
-
-		for(int i = 0; i < 3; ++i)
-		{
-			MainView.HSplitTop(25.0f, &Button, &MainView);
-			if(DoButton_Menu(&s_aMiscButtons[i], apLabels[i], 0, &Button))
-			{
-				g_Config.m_UiSettingsPage = aPages[i];
-			}
-			MainView.HSplitTop(5.0f, nullptr, &MainView);
-		}
+		MainView.HSplitTop(25.0f, &Button, &MainView);
+		Ui()->DoScrollbarOption(&g_Config.m_ClLolfreeBindConfirmMs, &g_Config.m_ClLolfreeBindConfirmMs, &Button, "Bind notice", 500, 5000, &CUi::ms_LinearScrollbarScale, 0u, " ms");
 	}
 	else if(s_CurTab == LOLFREE_TAB_CONFIGS)
 	{
-		static CButtonContainer s_aConfigButtons[3];
-		const char *apLabels[] = {Localize("Appearance"), Localize("Graphics"), Localize("DDNet")};
-		const int aPages[] = {SETTINGS_APPEARANCE, SETTINGS_GRAPHICS, SETTINGS_DDNET};
+		static CButtonContainer s_aThemeButtons[4];
+		const char *apLabels[] = {"Dark", "Pink", "Purple", "White"};
+		const unsigned aUiColors[] = {0xFF000000, 0xFF201018, 0xFF181020, 0xFF303030};
+		const unsigned aAccents[] = {0xFF69B4, 0xFF69B4, 0x9B59B6, 0xFFFFFF};
+		const int aOverlayAlphas[] = {45, 35, 35, 25};
 
-		for(int i = 0; i < 3; ++i)
+		for(int i = 0; i < 4; ++i)
 		{
 			MainView.HSplitTop(25.0f, &Button, &MainView);
-			if(DoButton_Menu(&s_aConfigButtons[i], apLabels[i], 0, &Button))
+			if(DoButton_Menu(&s_aThemeButtons[i], apLabels[i], 0, &Button))
 			{
-				g_Config.m_UiSettingsPage = aPages[i];
+				g_Config.m_UiColor = aUiColors[i];
+				g_Config.m_ClLolfreeAccentColor = aAccents[i];
+				g_Config.m_ClLolfreeOverlayAlpha = aOverlayAlphas[i];
 			}
 			MainView.HSplitTop(5.0f, nullptr, &MainView);
 		}
@@ -106,8 +100,11 @@ void CMenus::RenderSettingsLolfree(CUIRect MainView)
 		if(DoButton_Menu(&s_ResetButton, Localize("Reset"), 0, &Button))
 		{
 			g_Config.m_UiColor = 0xFF000000;
-			g_Config.m_ClLolfreeAccentColor = 0xFFFFFF;
+			g_Config.m_ClLolfreeAccentColor = 0xFF69B4;
 			g_Config.m_ClLolfreeOverlayAlpha = 45;
+			g_Config.m_ClUiScale = 100;
+			g_Config.m_ClLolfreeFpsAlpha = 100;
+			g_Config.m_ClLolfreeBindConfirmMs = 2000;
 		}
 	}
 }
